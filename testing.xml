@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Indigo Test Suite">
+
+    <listeners>
+        <listener class-name="org.anugraha.indigo.utils.TestListener"/>
+    </listeners>
+
+    <test name="Training Schedule Tests">
+        <classes>
+            <class name="org.anugraha.indigo.tests.UserDocsE2ETests"/>
+            
+            <!-- ✅ Add more test classes below -->
+            <!-- class name="org.anugraha.indigo.tests.LoginPageTests"/>
+            <class name="org.anugraha.indigo.tests.DashboardPageTests"/>
+            <class name="org.anugraha.indigo.tests.ProfilePageTests"/-->
+            
+        </classes>
+    </test>
+
+</suite>
